@@ -1510,8 +1510,6 @@ footer a:not(.logo):hover {
         height: 240px !important;
     }
 }
-object-position: top center;
-height: 380px;
 
 /* ========================================
    PROJETOS
@@ -1712,5 +1710,373 @@ height: 380px;
 
     .project-link {
         width: 100%;
+    }
+}
+
+
+/* ==========================================
+   REFINAMENTO PROFISSIONAL — 2026
+   Mantém a identidade rosa sofisticada
+========================================== */
+
+:root {
+    --pink: #c94f79;
+    --pink-dark: #a93e66;
+    --pink-light: #e9a0b8;
+    --pink-bg: #fff8fb;
+    --pink-soft: #fbeaf0;
+    --dark: #292128;
+    --wine: #633449;
+    --gray: #74666d;
+    --border: #ead9e0;
+    --shadow-soft: 0 18px 50px rgba(85, 42, 59, .08);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 105px;
+}
+
+body {
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.skip-link {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 1000;
+    padding: 11px 16px;
+    color: #fff;
+    background: var(--wine);
+    border-radius: 8px;
+    transform: translateY(-160%);
+    transition: transform .2s ease;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+:focus-visible {
+    outline: 3px solid var(--pink-light);
+    outline-offset: 4px;
+}
+
+header {
+    background: rgba(255, 255, 255, .92);
+    box-shadow: 0 4px 24px rgba(65, 34, 47, .035);
+}
+
+.navbar {
+    min-height: 82px;
+}
+
+.nav-links a {
+    font-size: 13px;
+}
+
+.hero {
+    position: relative;
+    min-height: 650px;
+    gap: clamp(32px, 5vw, 76px);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 12%;
+    left: -12%;
+    width: 360px;
+    height: 360px;
+    background: radial-gradient(circle, rgba(251, 226, 236, .8), transparent 70%);
+    pointer-events: none;
+}
+
+.hero h1 {
+    letter-spacing: -2px;
+}
+
+.hero h2 {
+    max-width: 540px;
+    font-size: clamp(17px, 2vw, 21px);
+    line-height: 1.5;
+}
+
+.description {
+    font-size: 15px;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 13px;
+    margin-top: 25px;
+    color: var(--wine);
+    background: var(--pink-bg);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-projeto,
+.project-link {
+    min-height: 46px;
+    border-radius: 999px;
+}
+
+.btn-primary,
+.btn-projeto,
+.btn-site {
+    box-shadow: 0 8px 20px rgba(201, 79, 121, .18);
+}
+
+.showcase-card,
+.about-content,
+.project-card,
+.projeto-principal,
+.contact-card,
+.certificate-card,
+.skill-card {
+    box-shadow: var(--shadow-soft);
+}
+
+.about-section {
+    background: linear-gradient(180deg, #fff8fb 0%, #fff 100%);
+}
+
+.about-content {
+    border-radius: 22px;
+}
+
+.about-content p {
+    font-size: 14px;
+}
+
+.projects-section {
+    background: #fff7fa;
+}
+
+.section-title {
+    max-width: 720px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.section-title h2,
+.about-content h2,
+.contact-text h2 {
+    letter-spacing: -.8px;
+}
+
+.projects-grid {
+    gap: 26px;
+}
+
+.project-card {
+    border-color: rgba(201, 79, 121, .15);
+    border-radius: 22px;
+}
+
+.project-preview {
+    height: 250px;
+    background: linear-gradient(135deg, #f8e7ee, #fff7fa);
+}
+
+.project-preview img {
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 28px;
+}
+
+.project-info h3 {
+    font-size: 24px;
+}
+
+.project-info > p:not(.project-category) {
+    font-size: 14px;
+}
+
+.project-link {
+    padding: 12px 18px;
+}
+
+.projeto-principal {
+    border-color: rgba(201, 79, 121, .18);
+    border-radius: 22px;
+}
+
+.projeto-conteudo {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    align-items: start;
+    gap: 34px;
+}
+
+.projeto-principal .projeto-imagens {
+    height: 330px !important;
+    margin: 0 !important;
+    border-radius: 16px;
+    background: #fff7fa;
+}
+
+.projeto-principal .projeto-imagens .imagem-principal {
+    object-fit: contain !important;
+    background: #fff;
+}
+
+.projeto-informacoes h3 {
+    font-size: clamp(28px, 3vw, 36px);
+}
+
+.lista-funcionalidades {
+    gap: 9px 20px;
+    font-size: 13px;
+}
+
+.projeto-tecnologias span,
+.technologies span,
+.about-tags span {
+    border: 1px solid rgba(201, 79, 121, .12);
+}
+
+.skills-section {
+    background: #fff;
+}
+
+.skill-card,
+.certificate-card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.skill-card:hover,
+.certificate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(85, 42, 59, .10);
+}
+
+.education-section {
+    background: #fff8fb;
+}
+
+.timeline-item {
+    border-left-color: var(--pink-light);
+}
+
+.contact-section {
+    background: #fff;
+}
+
+.contact-box {
+    border-radius: 24px;
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-card {
+    border-radius: 18px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 900px) {
+    .hero {
+        min-height: auto;
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .projeto-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .projeto-principal .projeto-imagens {
+        height: 300px !important;
+    }
+}
+
+@media (max-width: 650px) {
+    html {
+        scroll-padding-top: 145px;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .nav-links {
+        row-gap: 9px;
+    }
+
+    .hero {
+        padding-top: 52px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .availability {
+        justify-content: center;
+        max-width: 100%;
+        border-radius: 14px;
+        line-height: 1.5;
+    }
+
+    .section-title {
+        margin-bottom: 34px;
+    }
+
+    .project-preview {
+        height: 220px;
+    }
+
+    .project-info {
+        padding: 23px;
+    }
+
+    .projeto-principal {
+        padding: 20px;
+    }
+
+    .projeto-principal .projeto-imagens {
+        height: 220px !important;
+    }
+
+    .projeto-botoes {
+        flex-direction: column;
+    }
+
+    .projeto-botoes a {
+        width: 100%;
+    }
+
+    .contact-box {
+        padding: 24px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
 }
