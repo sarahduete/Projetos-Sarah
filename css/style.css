@@ -2287,3 +2287,67 @@ footer {
         font-size: 20px;
     }
 }
+
+
+/* AJUSTES FINAIS — CONTATO E DESTAQUE DERMA BEAUTY */
+.contact-text > .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 15px;
+    margin-bottom: 18px;
+    color: var(--pink-dark);
+    background: linear-gradient(135deg, #fff0f5, #fbe3ec);
+    border: 1px solid rgba(201, 79, 121, .2);
+    border-radius: 999px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    box-shadow: 0 6px 18px rgba(85, 42, 59, .06);
+}
+
+.contact-text > .eyebrow::before {
+    content: "✦";
+    color: var(--pink);
+    font-size: 14px;
+}
+
+.contact-text h2 {
+    max-width: 560px;
+    font-size: clamp(38px, 4.5vw, 52px);
+}
+
+.contact-text > p:not(.eyebrow) {
+    max-width: 520px;
+    font-size: 14px;
+}
+
+.projeto-principal .projeto-imagens {
+    overflow: hidden !important;
+    border-radius: 18px;
+}
+
+.projeto-principal .projeto-imagens .imagem-principal {
+    object-fit: cover !important;
+    object-position: top center !important;
+    transform: scale(1.12);
+    transition: transform .6s ease;
+}
+
+.projeto-principal:hover .projeto-imagens .imagem-principal {
+    transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+    .projeto-principal .projeto-imagens .imagem-principal {
+        transform: scale(1.08);
+    }
+    .projeto-principal:hover .projeto-imagens .imagem-principal {
+        transform: scale(1.12);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projeto-principal .projeto-imagens .imagem-principal {
+        transition: none;
+    }
+}
