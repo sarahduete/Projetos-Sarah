@@ -2462,3 +2462,46 @@ footer {
     object-fit: cover;
     object-position: top center;
 }
+
+
+/* VITRINE — FIDELY EM TAMANHO DE MINIATURA */
+.showcase-fidely {
+    width: 34%;
+    height: 142px;
+    bottom: 18px;
+    left: -2%;
+    z-index: 3;
+    border-radius: 13px;
+}
+.showcase-fidely > img {
+    display: block;
+    width: 100%;
+    height: 108px;
+    object-fit: cover;
+    object-position: top center;
+}
+.showcase-fidely > span {
+    display: block;
+    height: 33px;
+    padding: 8px 10px;
+    color: var(--pink-dark);
+    background: var(--pink-bg);
+    font-size: 10px;
+    font-weight: 700;
+}
+@media (max-width: 600px) {
+    .showcase-fidely {
+        width: 34%;
+        height: 116px;
+        bottom: 16px;
+        left: -1%;
+    }
+    .showcase-fidely > img {
+        height: 84px;
+    }
+    .showcase-fidely > span {
+        height: 31px;
+        padding: 7px 8px;
+        font-size: 9px;
+    }
+}
